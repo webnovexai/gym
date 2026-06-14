@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apex Gym — Ultra-premium fitness facility. Engineered for those who demand more. Book your class today." />
+  <title>Apex Gym — Forge Your Edge</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+       NAVIGATION
+       ================================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Apex Gym home">
+        APEX<span>.</span>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"    class="nav-link">Home</a></li>
+        <li><a href="classes.html"  class="nav-link">Classes</a></li>
+        <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+        <li><a href="pricing.html"  class="nav-link">Pricing</a></li>
+        <li><a href="pricing.html"  class="btn btn-primary btn-sm">Join Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================================================================
+       HERO — Full-bleed background video
+       ================================================================ -->
+  <section class="hero" aria-label="Hero section">
+
+    <!-- Background video loop — replace src with your cinematic gym footage -->
+    <div class="hero-video-wrap" aria-hidden="true">
+      <video
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        poster="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=80"
+        aria-hidden="true"
+      >
+        <!--
+          Replace the src attributes below with your actual .mp4 / .webm files.
+          Using a poster image as fallback while the video loads.
+          Example sources (royalty-free, replace with owned footage):
+          <source src="videos/hero.webm" type="video/webm" />
+          <source src="videos/hero.mp4" type="video/mp4" />
+        -->
+        <!-- Fallback: poster image is displayed when video cannot play -->
+      </video>
+    </div>
+
+    <!-- Dark vignette overlay -->
+    <div class="hero-vignette" aria-hidden="true"></div>
+
+    <!-- Hero content -->
+    <div class="hero-content">
+      <p class="hero-tagline" aria-label="Tagline">Where Elite Athletes Are Forged</p>
+
+      <h1>
+        Train Beyond<br />
+        <em>Every Limit.</em>
+      </h1>
+
+      <p class="hero-sub">
+        Apex is not a gym. It is a system — precision-engineered programming,
+        world-class coaches, and an environment that refuses mediocrity.
+      </p>
+
+      <div class="hero-actions">
+        <a href="pricing.html" class="btn btn-primary">Explore Memberships</a>
+        <a href="classes.html" class="btn btn-ghost">View Classes</a>
+      </div>
+    </div>
+
+    <!-- Floating stats -->
+    <div class="hero-stat-row" aria-label="Key statistics">
+      <div class="hero-stat">
+        <div class="hero-stat-number">2,400+</div>
+        <div class="hero-stat-label">Active Members</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">18</div>
+        <div class="hero-stat-label">Expert Coaches</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-number">97%</div>
+        <div class="hero-stat-label">Goal Achievement</div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ================================================================
+       PHILOSOPHY SECTION
+       ================================================================ -->
+  <section class="section" aria-labelledby="philosophy-heading">
+    <div class="container">
+      <div class="philosophy-grid">
+
+        <!-- Text column -->
+        <div class="philosophy-text reveal">
+          <p class="eyebrow">Our Philosophy</p>
+          <h2 id="philosophy-heading">Performance Is<br />a Practice.</h2>
+          <p>
+            Most gyms sell equipment access. We engineer transformation.
+            Every program at Apex is built on the intersection of sports
+            science, elite coaching methodology, and relentless member focus.
+          </p>
+          <p>
+            We believe the body achieves what the mind constructs —
+            and we provide both the environment and the expertise to
+            build something permanent.
+          </p>
+
+          <div class="philosophy-pillars">
+            <div class="pillar-card reveal reveal-delay-1">
+              <div class="pillar-icon">🔬</div>
+              <h4>Science-First Programming</h4>
+              <p>Every training block is periodized using current sports science evidence for measurable output.</p>
+            </div>
+            <div class="pillar-card reveal reveal-delay-2">
+              <div class="pillar-icon">🎯</div>
+              <h4>Individual Precision</h4>
+              <p>No generic plans. Each member receives a movement assessment and personalised load prescription.</p>
+            </div>
+            <div class="pillar-card reveal reveal-delay-3">
+              <div class="pillar-icon">🤝</div>
+              <h4>Community of Excellence</h4>
+              <p>Surround yourself with athletes who raise your standards by simply being in the same room.</p>
+            </div>
+            <div class="pillar-card reveal reveal-delay-4">
+              <div class="pillar-icon">♾️</div>
+              <h4>Recovery as Training</h4>
+              <p>Ice baths, compression therapy, and guided mobility sessions are built into your programme.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual column -->
+        <div class="philosophy-visual reveal reveal-delay-2">
+          <img
+            src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80"
+            alt="Apex athlete performing a barbell back squat in the premium training floor"
+            loading="lazy"
+          />
+          <div class="philosophy-visual-badge">
+            <span>12+</span>
+            <small>Years of Excellence</small>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       CLASSES PREVIEW — 2-up teaser row
+       ================================================================ -->
+  <section class="section section-alt" aria-labelledby="classes-preview-heading">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Signature Programming</p>
+        <h2 id="classes-preview-heading">Built for Every Discipline.</h2>
+        <p>From maximal strength to breathwork-based recovery, our four pillars cover every vector of elite performance.</p>
+      </div>
+
+      <div class="grid-4" style="margin-top: 2.5rem;">
+
+        <!-- Class preview cards -->
+        <div class="pillar-card reveal reveal-delay-1" style="text-align:center;">
+          <div class="pillar-icon" style="font-size:2.2rem;">🏗️</div>
+          <h4 style="margin-bottom:0.5rem;">Strength Architecture</h4>
+          <p>Compound lifts, progressive overload, peak power development.</p>
+        </div>
+
+        <div class="pillar-card reveal reveal-delay-2" style="text-align:center;">
+          <div class="pillar-icon" style="font-size:2.2rem;">⚡</div>
+          <h4 style="margin-bottom:0.5rem;">High-Octane HIIT</h4>
+          <p>Metabolic conditioning that builds cardiac capacity and burns relentlessly.</p>
+        </div>
+
+        <div class="pillar-card reveal reveal-delay-3" style="text-align:center;">
+          <div class="pillar-icon" style="font-size:2.2rem;">🧘</div>
+          <h4 style="margin-bottom:0.5rem;">Kinetic Yoga</h4>
+          <p>Dynamic mobility meets mindful strength — flexibility as a superpower.</p>
+        </div>
+
+        <div class="pillar-card reveal reveal-delay-4" style="text-align:center;">
+          <div class="pillar-icon" style="font-size:2.2rem;">🏅</div>
+          <h4 style="margin-bottom:0.5rem;">Elite CrossFit</h4>
+          <p>Functional movement at high intensity. Where champions are conditioned.</p>
+        </div>
+
+      </div>
+
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="classes.html" class="btn btn-ghost">See Full Schedule & Book →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       TESTIMONIALS SLIDER
+       ================================================================ -->
+  <section class="section testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center; margin-bottom: 1rem;">
+        <p class="eyebrow">Member Stories</p>
+        <h2 id="testimonials-heading">Results Don't Lie.</h2>
+      </div>
+
+      <div class="testimonials-track-wrap" role="region" aria-label="Testimonials slider">
+        <div class="testimonials-track" id="testimonials-track">
+
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card" role="group" aria-label="Testimonial 1 of 4">
+            <blockquote class="testimonial-quote">
+              Apex didn't just change my body — it rebuilt how I think about effort.
+              Six months in and I've surpassed goals I spent three years chasing elsewhere.
+            </blockquote>
+            <div class="testimonial-author">
+              <img
+                src="https://randomuser.me/api/portraits/men/32.jpg"
+                alt="Rohan Mehta"
+                class="testimonial-avatar"
+                loading="lazy"
+              />
+              <div>
+                <div class="testimonial-name">Rohan Mehta</div>
+                <div class="testimonial-role">Software Engineer · Member since 2023</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card" role="group" aria-label="Testimonial 2 of 4">
+            <blockquote class="testimonial-quote">
+              The Strength Architecture programme added 40kg to my deadlift in 12 weeks.
+              The coaches here understand biomechanics at a level I've never encountered.
+            </blockquote>
+            <div class="testimonial-author">
+              <img
+                src="https://randomuser.me/api/portraits/women/44.jpg"
+                alt="Priya Nair"
+                class="testimonial-avatar"
+                loading="lazy"
+              />
+              <div>
+                <div class="testimonial-name">Priya Nair</div>
+                <div class="testimonial-role">Architect · Member since 2022</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card" role="group" aria-label="Testimonial 3 of 4">
+            <blockquote class="testimonial-quote">
+              Kinetic Yoga fixed a shoulder issue that physios couldn't crack in two years.
+              The instructor's depth of knowledge is extraordinary — therapeutic and challenging.
+            </blockquote>
+            <div class="testimonial-author">
+              <img
+                src="https://randomuser.me/api/portraits/men/67.jpg"
+                alt="Vikram Sethi"
+                class="testimonial-avatar"
+                loading="lazy"
+              />
+              <div>
+                <div class="testimonial-name">Vikram Sethi</div>
+                <div class="testimonial-role">Entrepreneur · Member since 2021</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card" role="group" aria-label="Testimonial 4 of 4">
+            <blockquote class="testimonial-quote">
+              I've been to gyms across Dubai, London, and Singapore. Apex matches the best
+              of all of them — with a community that makes you earn your place.
+            </blockquote>
+            <div class="testimonial-author">
+              <img
+                src="https://randomuser.me/api/portraits/women/18.jpg"
+                alt="Ananya Krishnan"
+                class="testimonial-avatar"
+                loading="lazy"
+              />
+              <div>
+                <div class="testimonial-name">Ananya Krishnan</div>
+                <div class="testimonial-role">Investment Banker · Member since 2024</div>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /.testimonials-track -->
+      </div>
+
+      <!-- Controls -->
+      <div class="testimonials-controls" role="group" aria-label="Slider controls">
+        <button class="testimonials-btn testimonials-prev" aria-label="Previous testimonial">&#8592;</button>
+        <!-- Dots are injected by JS -->
+        <button class="testimonials-btn testimonials-next" aria-label="Next testimonial">&#8594;</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================================================================
+       CTA STRIP
+       ================================================================ -->
+  <section class="section" style="text-align:center; padding: 5rem 0;">
+    <div class="container reveal">
+      <p class="eyebrow">Ready to Begin?</p>
+      <h2 style="max-width: 18ch; margin: 0 auto var(--space-md);">
+        Your Best Performance Starts Here.
+      </h2>
+      <p style="max-width:46ch; margin: 0 auto var(--space-lg);">
+        Join 2,400+ athletes who chose to stop settling. Choose a membership tier
+        that fits your ambition and begin transforming in 48 hours.
+      </p>
+      <a href="pricing.html" class="btn btn-primary">View Membership Tiers</a>
+    </div>
+  </section>
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div>
+          <div class="footer-logo">APEX<span>.</span></div>
+          <p class="footer-desc">
+            Ultra-premium fitness. Precision programming. A community that refuses average.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Explore</div>
+          <ul class="footer-links">
+            <li><a href="classes.html"  class="footer-link">Classes</a></li>
+            <li><a href="trainers.html" class="footer-link">Trainers</a></li>
+            <li><a href="pricing.html"  class="footer-link">Memberships</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">About Apex</a></li>
+            <li><a href="#"          class="footer-link">Careers</a></li>
+            <li><a href="#"          class="footer-link">Press</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:+911234567890" class="footer-link">+91 12345 67890</a></li>
+            <li><a href="mailto:hello@apexgym.in" class="footer-link">hello@apexgym.in</a></li>
+            <li><span class="footer-link">MG Road, Bangalore 560001</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Apex Gym. All rights reserved.</p>
+        <div class="footer-socials" aria-label="Social media links">
+          <a href="#" class="social-btn" aria-label="Instagram">&#x1F4F7;</a>
+          <a href="#" class="social-btn" aria-label="YouTube">&#x25B6;</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

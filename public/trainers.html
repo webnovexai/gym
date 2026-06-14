@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apex Gym Trainers — World-class coaches dedicated to your transformation." />
+  <title>Trainers — Apex Gym</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Additional trainer-page specific styles */
+    .trainers-intro {
+      max-width: 62ch;
+    }
+
+    .trainer-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+      padding-top: var(--space-xl);
+      border-top: 1px solid var(--glass-border);
+    }
+
+    .trainer-stat-item {
+      text-align: center;
+    }
+
+    .trainer-stat-num {
+      font-family: var(--font-display);
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+      display: block;
+    }
+
+    .trainer-stat-lbl {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      margin-top: 0.4rem;
+    }
+
+    .trainer-cert {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      background: var(--gold-dim);
+      border: 1px solid var(--gold-border);
+      border-radius: 100px;
+      padding: 0.25rem 0.65rem;
+      margin-top: 0.5rem;
+      margin-right: 0.4rem;
+      display: inline-block;
+    }
+
+    @media (max-width: 680px) {
+      .trainer-stats { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================================================================
+       NAVIGATION
+       ================================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Apex Gym home">APEX<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"    class="nav-link">Home</a></li>
+        <li><a href="classes.html"  class="nav-link">Classes</a></li>
+        <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+        <li><a href="pricing.html"  class="nav-link">Pricing</a></li>
+        <li><a href="pricing.html"  class="btn btn-primary btn-sm">Join Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================================================================
+       PAGE HERO
+       ================================================================ -->
+  <header class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow">The Coaching Staff</p>
+      <h1 id="page-title">Coaches Who've<br />Lived It.</h1>
+      <p class="trainers-intro">
+        Every Apex trainer holds elite certifications and — more importantly —
+        carries real competitive experience. They don't teach theory.
+        They transfer lived performance knowledge.
+      </p>
+    </div>
+  </header>
+
+  <!-- ================================================================
+       TRAINERS GRID
+       ================================================================ -->
+  <main>
+    <section class="section" aria-labelledby="trainers-heading">
+      <div class="container">
+        <h2 class="visually-hidden" id="trainers-heading">Meet the Training Team</h2>
+
+        <div class="trainers-grid">
+
+          <!-- ---- Trainer 1: Marcus Teixeira ---- -->
+          <article class="trainer-card reveal" aria-label="Marcus Teixeira — Head Strength Coach">
+            <img
+              src="https://images.unsplash.com/photo-1567013127542-490d757e51cd?w=600&q=80"
+              alt="Marcus Teixeira, Head Strength Coach at Apex Gym"
+              class="trainer-img"
+              loading="lazy"
+            />
+            <div class="trainer-overlay">
+              <div class="trainer-name">Marcus Teixeira</div>
+              <div class="trainer-specialty">Head Strength Coach</div>
+              <p class="trainer-bio">
+                Former national powerlifting champion with 12 years of elite coaching
+                experience. Marcus holds NSCA-CSCS and FMS Level 2 certifications.
+                His philosophy: strength is not built in the gym — it is merely tested there.
+              </p>
+              <div class="trainer-icons" aria-label="Trainer certifications and social links">
+                <button class="trainer-icon-btn" title="NSCA-CSCS Certified" aria-label="NSCA certified">🏅</button>
+                <button class="trainer-icon-btn" title="FMS Level 2" aria-label="FMS Level 2">📐</button>
+                <button class="trainer-icon-btn" title="Connect on Instagram" aria-label="Instagram">📷</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- Trainer 2: Aisha Rodrigues ---- -->
+          <article class="trainer-card reveal reveal-delay-2" aria-label="Aisha Rodrigues — HIIT & Conditioning Specialist">
+            <img
+              src="https://images.unsplash.com/photo-1594381898411-846e7d193883?w=600&q=80"
+              alt="Aisha Rodrigues, HIIT and Conditioning Specialist at Apex Gym"
+              class="trainer-img"
+              loading="lazy"
+            />
+            <div class="trainer-overlay">
+              <div class="trainer-name">Aisha Rodrigues</div>
+              <div class="trainer-specialty">HIIT & Conditioning</div>
+              <p class="trainer-bio">
+                Former middle-distance track athlete turned metabolic conditioning expert.
+                ACE-CPT and Precision Nutrition certified. Aisha has coached national-level
+                athletes to peak VO₂ max outputs and is a specialist in fat adaptation protocols.
+              </p>
+              <div class="trainer-icons">
+                <button class="trainer-icon-btn" title="ACE Certified" aria-label="ACE certified">⚡</button>
+                <button class="trainer-icon-btn" title="Precision Nutrition" aria-label="Nutrition certified">🥗</button>
+                <button class="trainer-icon-btn" title="Instagram" aria-label="Instagram">📷</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- Trainer 3: Leila Srinivas ---- -->
+          <article class="trainer-card reveal reveal-delay-4" aria-label="Leila Srinivas — Mobility & Kinetic Yoga Lead">
+            <img
+              src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80"
+              alt="Leila Srinivas, Mobility and Kinetic Yoga Lead at Apex Gym"
+              class="trainer-img"
+              loading="lazy"
+            />
+            <div class="trainer-overlay">
+              <div class="trainer-name">Leila Srinivas</div>
+              <div class="trainer-specialty">Mobility & Kinetic Yoga</div>
+              <p class="trainer-bio">
+                500-hour RYT trained in Mysore and certified sports movement specialist.
+                Leila fuses eastern breathwork tradition with western biomechanics research —
+                creating mobility sessions that recover athletes faster and prevent injury.
+              </p>
+              <div class="trainer-icons">
+                <button class="trainer-icon-btn" title="500hr RYT" aria-label="500hr RYT certified">🧘</button>
+                <button class="trainer-icon-btn" title="Sports Movement" aria-label="Sports movement certified">🔬</button>
+                <button class="trainer-icon-btn" title="Instagram" aria-label="Instagram">📷</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- Trainer 4: Dev Kapoor ---- -->
+          <article class="trainer-card reveal" aria-label="Dev Kapoor — CrossFit & Functional Performance Coach">
+            <img
+              src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80"
+              alt="Dev Kapoor, CrossFit and Functional Performance Coach at Apex Gym"
+              class="trainer-img"
+              loading="lazy"
+            />
+            <div class="trainer-overlay">
+              <div class="trainer-name">Dev Kapoor</div>
+              <div class="trainer-specialty">CrossFit & Functional Performance</div>
+              <p class="trainer-bio">
+                CrossFit Level 2 Trainer and Olympic Weightlifting coach. Dev competed in the
+                CrossFit Regionals (South Asia) for four consecutive years. Known for breaking
+                athletes' perceived limits through structured progressive intensity exposure.
+              </p>
+              <div class="trainer-icons">
+                <button class="trainer-icon-btn" title="CF-L2 Certified" aria-label="CrossFit Level 2">🏋️</button>
+                <button class="trainer-icon-btn" title="Olympic Lifting" aria-label="Olympic lifting certified">🥇</button>
+                <button class="trainer-icon-btn" title="Instagram" aria-label="Instagram">📷</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- Trainer 5: Nadia Fernandes ---- -->
+          <article class="trainer-card reveal reveal-delay-2" aria-label="Nadia Fernandes — Sports Rehabilitation & Recovery Specialist">
+            <img
+              src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?w=600&q=80"
+              alt="Nadia Fernandes, Sports Rehab and Recovery Specialist at Apex Gym"
+              class="trainer-img"
+              loading="lazy"
+            />
+            <div class="trainer-overlay">
+              <div class="trainer-name">Nadia Fernandes</div>
+              <div class="trainer-specialty">Sports Rehab & Recovery</div>
+              <p class="trainer-bio">
+                Master's in Sports Physiotherapy from Christ University. Nadia leads our
+                recovery programme — ice bath protocols, compression therapy, and post-WOD
+                mobility circuits — ensuring every member trains more, not less, over time.
+              </p>
+              <div class="trainer-icons">
+                <button class="trainer-icon-btn" title="MSc Sports Physio" aria-label="MSc Sports Physiotherapy">💊</button>
+                <button class="trainer-icon-btn" title="IASTM Certified" aria-label="IASTM Certified">🩺</button>
+                <button class="trainer-icon-btn" title="Instagram" aria-label="Instagram">📷</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- Trainer 6: Arjun Pillai ---- -->
+          <article class="trainer-card reveal reveal-delay-4" aria-label="Arjun Pillai — Nutrition & Performance Coach">
+            <img
+              src="https://images.unsplash.com/photo-1583500178690-594f8993c5e5?w=600&q=80"
+              alt="Arjun Pillai, Nutrition and Performance Coach at Apex Gym"
+              class="trainer-img"
+              loading="lazy"
+            />
+            <div class="trainer-overlay">
+              <div class="trainer-name">Arjun Pillai</div>
+              <div class="trainer-specialty">Nutrition & Performance</div>
+              <p class="trainer-bio">
+                Registered dietitian and performance nutrition consultant. Arjun has worked
+                with IPL cricket franchises, national athletics teams, and now brings
+                evidence-based fuelling strategies to every Apex member's programme.
+              </p>
+              <div class="trainer-icons">
+                <button class="trainer-icon-btn" title="Registered Dietitian" aria-label="Registered Dietitian">🥑</button>
+                <button class="trainer-icon-btn" title="Sports Nutrition" aria-label="Sports Nutrition certified">📊</button>
+                <button class="trainer-icon-btn" title="Instagram" aria-label="Instagram">📷</button>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.trainers-grid -->
+
+        <!-- Team Stats Bar -->
+        <div class="trainer-stats reveal">
+          <div class="trainer-stat-item">
+            <span class="trainer-stat-num">18</span>
+            <div class="trainer-stat-lbl">Elite Coaches</div>
+          </div>
+          <div class="trainer-stat-item">
+            <span class="trainer-stat-num">142+</span>
+            <div class="trainer-stat-lbl">Combined Certifications</div>
+          </div>
+          <div class="trainer-stat-item">
+            <span class="trainer-stat-num">6</span>
+            <div class="trainer-stat-lbl">National Champions</div>
+          </div>
+          <div class="trainer-stat-item">
+            <span class="trainer-stat-num">9,600+</span>
+            <div class="trainer-stat-lbl">Members Transformed</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------------
+         CTA STRIP — Book a class
+         ---------------------------------------------------------------- -->
+    <section class="section section-alt" style="text-align:center; padding:5rem 0;">
+      <div class="container reveal">
+        <p class="eyebrow">Train With the Best</p>
+        <h2 style="max-width:16ch; margin: 0 auto var(--space-md);">
+          Ready to Meet Your Coach?
+        </h2>
+        <p style="max-width:44ch; margin: 0 auto var(--space-lg);">
+          Every Apex class is led by one of these experts. Reserve your slot now
+          and experience the difference a great coach makes.
+        </p>
+        <a href="classes.html" class="btn btn-primary">Book a Class</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">APEX<span>.</span></div>
+          <p class="footer-desc">Ultra-premium fitness. Precision programming. A community that refuses average.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Explore</div>
+          <ul class="footer-links">
+            <li><a href="classes.html"  class="footer-link">Classes</a></li>
+            <li><a href="trainers.html" class="footer-link">Trainers</a></li>
+            <li><a href="pricing.html"  class="footer-link">Memberships</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">About Apex</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:+911234567890" class="footer-link">+91 12345 67890</a></li>
+            <li><a href="mailto:hello@apexgym.in" class="footer-link">hello@apexgym.in</a></li>
+            <li><span class="footer-link">MG Road, Bangalore 560001</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Apex Gym. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram">&#x1F4F7;</a>
+          <a href="#" class="social-btn" aria-label="YouTube">&#x25B6;</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
