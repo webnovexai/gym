@@ -246,7 +246,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
 
       if (!activeSlotSelection || !activeSlotSelection.value) {
-        displayFieldSpecificError('field-slot', 'An athletic time timeframe must be allocated.');
+        displayFieldSpecificError('field-slot', 'An athletic timeframe must be allocated.');
         isFormExecutionValid = false;
       }
 
@@ -294,6 +294,7 @@ document.addEventListener('DOMContentLoaded', () => {
       toggleFormButtonSpinner(true);
 
       try {
+        // Kept relative to ensure portability across local environment and live serverless Vercel function instances
         const serverEndpointResponse = await fetch('/api/bookings', {
           method: 'POST',
           headers: {
@@ -336,7 +337,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
       } catch (networkInterfaceError) {
         console.error('APEX Engine Network Fault:', networkInterfaceError);
-        displayFieldSpecificError('field-slot', 'Connection dropped between platform links. Verify link status and retry.');
+        displayFieldSpecificError('field-slot', 'Connection dropped. If testing locally, open your project through http://localhost:5000 instead of Live Server.');
       } finally {
         toggleFormButtonSpinner(false);
       }
