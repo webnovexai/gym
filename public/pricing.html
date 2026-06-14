@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apex Gym Membership Pricing — Monthly, Quarterly, and VIP Annual plans for serious athletes." />
+  <title>Memberships — Apex Gym</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* Pricing page–specific overrides */
+    .pricing-section-header {
+      text-align: center;
+      max-width: 52ch;
+      margin: 0 auto var(--space-xl);
+    }
+
+    .pricing-section-header .eyebrow { display: block; }
+
+    .pricing-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      margin-top: var(--space-sm);
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+    }
+
+    .faq-item {
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-md);
+    }
+
+    .faq-q {
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .faq-a {
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .money-back {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      margin-top: var(--space-xl);
+      padding: var(--space-md) var(--space-lg);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      background: var(--gold-dim);
+      max-width: 520px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .money-back-icon { font-size: 2rem; flex-shrink: 0; }
+
+    .money-back-text h4 {
+      font-size: 0.9rem;
+      color: var(--gold);
+      margin-bottom: 0.2rem;
+    }
+
+    .money-back-text p { font-size: 0.8rem; }
+
+    @media (max-width: 680px) {
+      .faq-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================================================================
+       NAVIGATION
+       ================================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Apex Gym home">APEX<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"    class="nav-link">Home</a></li>
+        <li><a href="classes.html"  class="nav-link">Classes</a></li>
+        <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+        <li><a href="pricing.html"  class="nav-link">Pricing</a></li>
+        <li><a href="pricing.html"  class="btn btn-primary btn-sm">Join Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================================================================
+       PAGE HERO
+       ================================================================ -->
+  <header class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow">Membership Tiers</p>
+      <h1 id="page-title">Invest in Your<br />Peak Performance.</h1>
+      <p>
+        Choose the commitment level that matches your ambition. Every tier
+        gives you unrestricted access to Apex's facilities, classes, and coaching ecosystem.
+      </p>
+    </div>
+  </header>
+
+  <!-- ================================================================
+       PRICING CARDS
+       ================================================================ -->
+  <main>
+    <section class="section" aria-labelledby="pricing-heading">
+      <div class="container">
+        <div class="pricing-section-header reveal">
+          <p class="eyebrow">Simple, Transparent Pricing</p>
+          <h2 id="pricing-heading">No Hidden Costs.<br />No Compromises.</h2>
+          <p style="margin-top:0.75rem;">All plans include full facility access, group classes, and recovery amenities.</p>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- ---- Tier 1: Monthly ---- -->
+          <div class="pricing-card" role="article" aria-label="Monthly membership tier">
+            <div class="pricing-badge badge-standard">Monthly</div>
+
+            <div class="pricing-tier-name">Apex Standard</div>
+
+            <div class="pricing-price" aria-label="Price: ₹4,999 per month">
+              <span class="pricing-currency">₹</span>
+              <span class="pricing-amount">4,999</span>
+            </div>
+            <div class="pricing-period">per month · billed monthly</div>
+
+            <div class="pricing-divider" aria-hidden="true"></div>
+
+            <ul class="pricing-features" aria-label="Monthly plan features">
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Unlimited facility access (5 AM – 11 PM)
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                All 4 group class disciplines
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Locker room &amp; shower access
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                App-based class booking
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Initial movement assessment (1 session)
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-no" aria-label="Not included">—</span>
+                <span style="color:var(--text-dim)">Personal training sessions</span>
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-no" aria-label="Not included">—</span>
+                <span style="color:var(--text-dim)">Nutrition consultation</span>
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-no" aria-label="Not included">—</span>
+                <span style="color:var(--text-dim)">Recovery therapy access</span>
+              </li>
+            </ul>
+
+            <a href="classes.html" class="btn btn-ghost pricing-cta">
+              Start Monthly
+            </a>
+          </div>
+
+          <!-- ---- Tier 2: Quarterly (most popular) ---- -->
+          <div class="pricing-card" role="article" aria-label="Quarterly membership tier — most popular">
+            <div class="pricing-badge badge-popular">&#10003; Most Popular</div>
+
+            <div class="pricing-tier-name">Apex Quarterly</div>
+
+            <div class="pricing-price" aria-label="Price: ₹3,699 per month">
+              <span class="pricing-currency">₹</span>
+              <span class="pricing-amount">3,699</span>
+            </div>
+            <div class="pricing-period">per month · billed ₹11,099 every 3 months</div>
+
+            <div class="pricing-divider" aria-hidden="true"></div>
+
+            <ul class="pricing-features" aria-label="Quarterly plan features">
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Unlimited facility access (5 AM – 11 PM)
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                All 4 group class disciplines
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Locker room &amp; shower access
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                App-based class booking (priority)
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Quarterly movement reassessment
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                2× personal training sessions / quarter
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Nutrition consultation (1 session)
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-no" aria-label="Not included">—</span>
+                <span style="color:var(--text-dim)">Recovery therapy access</span>
+              </li>
+            </ul>
+
+            <a href="classes.html" class="btn btn-primary pricing-cta">
+              Start Quarterly — Save 26%
+            </a>
+          </div>
+
+          <!-- ---- Tier 3: VIP Annual ---- -->
+          <div class="pricing-card vip" role="article" aria-label="VIP Annual membership tier — premium">
+            <div class="pricing-badge badge-vip">⭑ VIP Annual</div>
+
+            <div class="pricing-tier-name">Apex VIP</div>
+
+            <div class="pricing-price" aria-label="Price: ₹2,799 per month">
+              <span class="pricing-currency" style="color:#D4AF37;">₹</span>
+              <span class="pricing-amount">2,799</span>
+            </div>
+            <div class="pricing-period">per month · billed ₹33,588 annually</div>
+
+            <div class="pricing-divider" style="background: rgba(212,175,55,0.2);" aria-hidden="true"></div>
+
+            <ul class="pricing-features" aria-label="VIP Annual plan features">
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Unlimited facility access (24/7 key-fob)
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                All 4 group class disciplines
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Premium locker with towel service
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Unlimited priority class bookings
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Monthly movement reassessment
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                8× personal training sessions / month
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Unlimited nutrition consultations
+              </li>
+              <li class="pricing-feature">
+                <span class="pricing-feature-icon feature-yes" aria-label="Included">✓</span>
+                Full recovery therapy access
+              </li>
+            </ul>
+
+            <a href="classes.html" class="btn btn-primary pricing-cta" style="background:linear-gradient(135deg,#D4AF37,#C5A059);">
+              Start VIP — Save 44%
+            </a>
+          </div>
+
+        </div><!-- /.pricing-grid -->
+
+        <!-- Money-back guarantee badge -->
+        <div class="money-back reveal" role="note" aria-label="14-day money back guarantee">
+          <div class="money-back-icon">🛡️</div>
+          <div class="money-back-text">
+            <h4>14-Day Money-Back Guarantee</h4>
+            <p>Not satisfied in your first two weeks? We'll refund your membership in full. No questions, no paperwork.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================================================================
+         COMPARISON TABLE (accessibility-friendly)
+         ================================================================ -->
+    <section class="section section-alt" aria-labelledby="compare-heading">
+      <div class="container">
+        <div class="section-header reveal" style="text-align:center; margin-bottom:3rem;">
+          <p class="eyebrow">Full Comparison</p>
+          <h2 id="compare-heading">What's Included in Each Plan</h2>
+        </div>
+
+        <div style="overflow-x:auto;">
+          <table
+            role="table"
+            aria-label="Membership plan comparison"
+            style="
+              width:100%;
+              border-collapse:collapse;
+              font-size:0.88rem;
+            "
+          >
+            <thead>
+              <tr style="border-bottom:1px solid var(--glass-border);">
+                <th scope="col" style="text-align:left;padding:1rem 1.2rem;font-family:var(--font-display);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-dim);font-weight:600;">Feature</th>
+                <th scope="col" style="text-align:center;padding:1rem 1.2rem;font-family:var(--font-display);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--text-secondary);font-weight:600;">Monthly</th>
+                <th scope="col" style="text-align:center;padding:1rem 1.2rem;font-family:var(--font-display);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);font-weight:600;">Quarterly</th>
+                <th scope="col" style="text-align:center;padding:1rem 1.2rem;font-family:var(--font-display);font-size:0.7rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold);font-weight:700;border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">VIP Annual</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Helper macro via repeated table rows -->
+              <tr style="border-bottom:1px solid var(--glass-border);">
+                <td style="padding:0.9rem 1.2rem;color:var(--text-secondary);">Facility Hours</td>
+                <td style="text-align:center;color:var(--text-dim);">5 AM – 11 PM</td>
+                <td style="text-align:center;color:var(--text-dim);">5 AM – 11 PM</td>
+                <td style="text-align:center;color:var(--gold);border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">24/7 Key-Fob</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--glass-border);">
+                <td style="padding:0.9rem 1.2rem;color:var(--text-secondary);">Group Classes</td>
+                <td style="text-align:center;color:var(--gold);">✓ All 4</td>
+                <td style="text-align:center;color:var(--gold);">✓ All 4</td>
+                <td style="text-align:center;color:var(--gold);border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">✓ All 4</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--glass-border);">
+                <td style="padding:0.9rem 1.2rem;color:var(--text-secondary);">Personal Training</td>
+                <td style="text-align:center;color:var(--text-dim);">—</td>
+                <td style="text-align:center;color:var(--text-secondary);">2× / quarter</td>
+                <td style="text-align:center;color:var(--gold);border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">8× / month</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--glass-border);">
+                <td style="padding:0.9rem 1.2rem;color:var(--text-secondary);">Nutrition Consultation</td>
+                <td style="text-align:center;color:var(--text-dim);">—</td>
+                <td style="text-align:center;color:var(--text-secondary);">1 session</td>
+                <td style="text-align:center;color:var(--gold);border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">Unlimited</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--glass-border);">
+                <td style="padding:0.9rem 1.2rem;color:var(--text-secondary);">Recovery Therapy</td>
+                <td style="text-align:center;color:var(--text-dim);">—</td>
+                <td style="text-align:center;color:var(--text-dim);">—</td>
+                <td style="text-align:center;color:var(--gold);border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">✓ Unlimited</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--glass-border);">
+                <td style="padding:0.9rem 1.2rem;color:var(--text-secondary);">Movement Assessment</td>
+                <td style="text-align:center;color:var(--text-secondary);">Initial only</td>
+                <td style="text-align:center;color:var(--text-secondary);">Quarterly</td>
+                <td style="text-align:center;color:var(--gold);border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">Monthly</td>
+              </tr>
+              <tr>
+                <td style="padding:0.9rem 1.2rem;color:var(--text-secondary);">Locker Access</td>
+                <td style="text-align:center;color:var(--text-secondary);">Shared</td>
+                <td style="text-align:center;color:var(--text-secondary);">Shared</td>
+                <td style="text-align:center;color:var(--gold);border-left:1px solid var(--gold-border);border-right:1px solid var(--gold-border);">Dedicated + Towel</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         FAQ
+         ================================================================ -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Frequently Asked</p>
+          <h2 id="faq-heading">Common Questions</h2>
+        </div>
+
+        <div class="faq-grid">
+          <div class="faq-item reveal">
+            <div class="faq-q">Can I freeze my membership?</div>
+            <p class="faq-a">Yes. All tiers allow up to 60 days of freeze per year for travel, injury, or personal reasons. Contact us 48 hours in advance and we'll pause your billing cycle.</p>
+          </div>
+          <div class="faq-item reveal reveal-delay-2">
+            <div class="faq-q">Is there a joining fee?</div>
+            <p class="faq-a">Quarterly and VIP Annual plans have no joining fee. Monthly plans carry a one-time ₹999 activation fee waived during launch promotions.</p>
+          </div>
+          <div class="faq-item reveal reveal-delay-1">
+            <div class="faq-q">How do I book classes?</div>
+            <p class="faq-a">Via our website's booking page or WhatsApp — your confirmation arrives in seconds and our admin team receives instant notification to secure your slot.</p>
+          </div>
+          <div class="faq-item reveal reveal-delay-3">
+            <div class="faq-q">What if I want to upgrade mid-cycle?</div>
+            <p class="faq-a">You can upgrade your tier at any time. We'll pro-rate the difference and credit it immediately — no waiting until your next billing date.</p>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-q">Are personal training sessions transferable?</div>
+            <p class="faq-a">PT sessions included in Quarterly and VIP plans are tied to the primary member and cannot be transferred. Unused sessions roll over for one billing cycle only.</p>
+          </div>
+          <div class="faq-item reveal reveal-delay-2">
+            <div class="faq-q">Is the gym open on public holidays?</div>
+            <p class="faq-a">Monthly and Quarterly members: facility operates on a reduced schedule (7 AM – 6 PM) on public holidays. VIP members retain 24/7 key-fob access year-round.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">APEX<span>.</span></div>
+          <p class="footer-desc">Ultra-premium fitness. Precision programming. A community that refuses average.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Explore</div>
+          <ul class="footer-links">
+            <li><a href="classes.html"  class="footer-link">Classes</a></li>
+            <li><a href="trainers.html" class="footer-link">Trainers</a></li>
+            <li><a href="pricing.html"  class="footer-link">Memberships</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">About Apex</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:+911234567890" class="footer-link">+91 12345 67890</a></li>
+            <li><a href="mailto:hello@apexgym.in" class="footer-link">hello@apexgym.in</a></li>
+            <li><span class="footer-link">MG Road, Bangalore 560001</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Apex Gym. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram">&#x1F4F7;</a>
+          <a href="#" class="social-btn" aria-label="YouTube">&#x25B6;</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

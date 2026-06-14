@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Apex Gym Classes — Strength Architecture, HIIT, Kinetic Yoga, Elite CrossFit. Book your slot." />
+  <title>Classes — Apex Gym</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+       NAVIGATION
+       ================================================================ -->
+  <nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Apex Gym home">APEX<span>.</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html"    class="nav-link">Home</a></li>
+        <li><a href="classes.html"  class="nav-link">Classes</a></li>
+        <li><a href="trainers.html" class="nav-link">Trainers</a></li>
+        <li><a href="pricing.html"  class="nav-link">Pricing</a></li>
+        <li><a href="pricing.html"  class="btn btn-primary btn-sm">Join Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ================================================================
+       PAGE HERO
+       ================================================================ -->
+  <header class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow">Signature Disciplines</p>
+      <h1 id="page-title">Curated for the Serious.</h1>
+      <p>
+        Four elite disciplines. One world-class facility. Reserve your spot and
+        train alongside athletes who hold themselves to the highest standard.
+      </p>
+    </div>
+  </header>
+
+  <!-- ================================================================
+       CLASSES GRID
+       ================================================================ -->
+  <main>
+    <section class="section" aria-labelledby="classes-heading">
+      <div class="container">
+        <div class="classes-grid">
+
+          <!-- ---- CLASS 1: Strength Architecture ---- -->
+          <article
+            class="class-card reveal"
+            aria-label="Strength Architecture class"
+          >
+            <div class="class-video-wrap">
+              <!--
+                Replace these src values with your actual video files.
+                Suggested free stock videos: Pexels / Coverr / Pixabay
+                e.g.: https://www.pexels.com/video/person-barbell-gym/
+                The video is muted, looped, and controlled via IntersectionObserver in main.js.
+              -->
+              <video
+                class="class-video"
+                muted
+                loop
+                playsinline
+                poster="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=800&q=80"
+                aria-label="Strength Architecture workout preview"
+              >
+                <!--
+                  <source src="videos/strength.webm" type="video/webm" />
+                  <source src="videos/strength.mp4"  type="video/mp4" />
+                -->
+              </video>
+              <div class="class-video-overlay" aria-hidden="true"></div>
+              <span class="class-badge">60 min</span>
+            </div>
+
+            <div class="class-body">
+              <div class="class-meta">
+                <span class="class-meta-item">
+                  <!-- Clock icon -->
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  60 Minutes
+                </span>
+                <span class="class-meta-item">
+                  <!-- Users icon -->
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  Max 12 Members
+                </span>
+                <span class="class-meta-item">
+                  <!-- Bar chart icon for intensity -->
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                  Advanced
+                </span>
+              </div>
+
+              <h3>Strength Architecture</h3>
+              <p>
+                Built on compound movement science — squat, hinge, press, and pull.
+                Each 60-minute session follows a structured periodisation block designed
+                to maximise progressive overload, peak power, and structural integrity.
+                Beginners welcome with scaled programming.
+              </p>
+
+              <div class="class-footer">
+                <div class="class-coach">
+                  Coach: <strong>Marcus Teixeira</strong>
+                </div>
+                <button
+                  class="btn btn-primary btn-sm reserve-btn"
+                  data-class="Strength Architecture"
+                  data-coach="Coach Marcus Teixeira"
+                  aria-haspopup="dialog"
+                >
+                  Reserve Slot
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- CLASS 2: High-Octane HIIT ---- -->
+          <article
+            class="class-card reveal reveal-delay-2"
+            aria-label="High-Octane HIIT class"
+          >
+            <div class="class-video-wrap">
+              <video
+                class="class-video"
+                muted
+                loop
+                playsinline
+                poster="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80"
+                aria-label="High-Octane HIIT workout preview"
+              >
+                <!--
+                  <source src="videos/hiit.webm" type="video/webm" />
+                  <source src="videos/hiit.mp4"  type="video/mp4" />
+                -->
+              </video>
+              <div class="class-video-overlay" aria-hidden="true"></div>
+              <span class="class-badge">45 min</span>
+            </div>
+
+            <div class="class-body">
+              <div class="class-meta">
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  45 Minutes
+                </span>
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  Max 20 Members
+                </span>
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                  All Levels
+                </span>
+              </div>
+
+              <h3>High-Octane HIIT</h3>
+              <p>
+                Interval-based metabolic conditioning at its most efficient.
+                Rotating stations combine plyometrics, kettlebell circuits, and
+                sprint-based cardio for maximum caloric expenditure and cardiac
+                adaptation — all in 45 relentless minutes.
+              </p>
+
+              <div class="class-footer">
+                <div class="class-coach">
+                  Coach: <strong>Aisha Rodrigues</strong>
+                </div>
+                <button
+                  class="btn btn-primary btn-sm reserve-btn"
+                  data-class="High-Octane HIIT"
+                  data-coach="Coach Aisha Rodrigues"
+                  aria-haspopup="dialog"
+                >
+                  Reserve Slot
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- CLASS 3: Kinetic Yoga ---- -->
+          <article
+            class="class-card reveal reveal-delay-1"
+            aria-label="Kinetic Yoga class"
+          >
+            <div class="class-video-wrap">
+              <video
+                class="class-video"
+                muted
+                loop
+                playsinline
+                poster="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=800&q=80"
+                aria-label="Kinetic Yoga workout preview"
+              >
+                <!--
+                  <source src="videos/yoga.webm" type="video/webm" />
+                  <source src="videos/yoga.mp4"  type="video/mp4" />
+                -->
+              </video>
+              <div class="class-video-overlay" aria-hidden="true"></div>
+              <span class="class-badge">75 min</span>
+            </div>
+
+            <div class="class-body">
+              <div class="class-meta">
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  75 Minutes
+                </span>
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  Max 16 Members
+                </span>
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                  Intermediate
+                </span>
+              </div>
+
+              <h3>Kinetic Yoga</h3>
+              <p>
+                Functional mobility meets mindful strength. Kinetic Yoga fuses
+                dynamic vinyasa flows, loaded stretching techniques, and breathwork
+                protocols that unlock joint range of motion and fortify connective tissue
+                — the performance advantage most athletes ignore.
+              </p>
+
+              <div class="class-footer">
+                <div class="class-coach">
+                  Coach: <strong>Leila Srinivas</strong>
+                </div>
+                <button
+                  class="btn btn-primary btn-sm reserve-btn"
+                  data-class="Kinetic Yoga"
+                  data-coach="Coach Leila Srinivas"
+                  aria-haspopup="dialog"
+                >
+                  Reserve Slot
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---- CLASS 4: Elite CrossFit ---- -->
+          <article
+            class="class-card reveal reveal-delay-3"
+            aria-label="Elite CrossFit class"
+          >
+            <div class="class-video-wrap">
+              <video
+                class="class-video"
+                muted
+                loop
+                playsinline
+                poster="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=800&q=80"
+                aria-label="Elite CrossFit workout preview"
+              >
+                <!--
+                  <source src="videos/crossfit.webm" type="video/webm" />
+                  <source src="videos/crossfit.mp4"  type="video/mp4" />
+                -->
+              </video>
+              <div class="class-video-overlay" aria-hidden="true"></div>
+              <span class="class-badge">50 min</span>
+            </div>
+
+            <div class="class-body">
+              <div class="class-meta">
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                  50 Minutes
+                </span>
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                  Max 14 Members
+                </span>
+                <span class="class-meta-item">
+                  <svg viewBox="0 0 24 24" stroke-width="1.8" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+                  Advanced
+                </span>
+              </div>
+
+              <h3>Elite CrossFit</h3>
+              <p>
+                The crucible of functional fitness. Daily WODs blending Olympic
+                lifting, gymnastics, and monostructural cardio are programmed by
+                nationally-ranked CrossFit coaches — delivering GPP that transfers
+                to every athletic pursuit.
+              </p>
+
+              <div class="class-footer">
+                <div class="class-coach">
+                  Coach: <strong>Dev Kapoor</strong>
+                </div>
+                <button
+                  class="btn btn-primary btn-sm reserve-btn"
+                  data-class="Elite CrossFit"
+                  data-coach="Coach Dev Kapoor"
+                  aria-haspopup="dialog"
+                >
+                  Reserve Slot
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /.classes-grid -->
+      </div>
+    </section>
+  </main>
+
+  <!-- ================================================================
+       BOOKING MODAL
+       ================================================================ -->
+  <div
+    id="booking-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-describedby="modal-desc"
+  >
+    <div class="modal">
+
+      <div class="modal-header">
+        <div>
+          <h2 class="modal-title" id="modal-title">Reserve Your Slot</h2>
+          <p class="modal-subtitle" id="modal-desc">Secure your spot in seconds.</p>
+        </div>
+        <button class="modal-close" aria-label="Close booking modal">&#x2715;</button>
+      </div>
+
+      <!-- Booking Form -->
+      <form id="booking-form" novalidate aria-label="Class booking form">
+
+        <!-- Full Name -->
+        <div class="form-group">
+          <label class="form-label" for="field-name">Full Name</label>
+          <input
+            type="text"
+            id="field-name"
+            class="form-input"
+            placeholder="e.g. Rohan Mehta"
+            autocomplete="name"
+            required
+            aria-required="true"
+            aria-describedby="error-field-name"
+          />
+          <span id="error-field-name" class="form-error" role="alert"></span>
+        </div>
+
+        <!-- Phone Number -->
+        <div class="form-group">
+          <label class="form-label" for="field-phone">WhatsApp / Phone Number</label>
+          <input
+            type="tel"
+            id="field-phone"
+            class="form-input"
+            placeholder="+91 98765 43210"
+            autocomplete="tel"
+            required
+            aria-required="true"
+            aria-describedby="error-field-phone"
+          />
+          <span id="error-field-phone" class="form-error" role="alert"></span>
+        </div>
+
+        <!-- Class Name — auto-filled from card data attribute -->
+        <div class="form-group">
+          <label class="form-label" for="field-class">Selected Class</label>
+          <select
+            id="field-class"
+            class="form-select"
+            required
+            aria-required="true"
+            aria-describedby="error-field-class"
+          >
+            <option value="" disabled selected>Choose a class</option>
+            <option value="Strength Architecture">Strength Architecture</option>
+            <option value="High-Octane HIIT">High-Octane HIIT</option>
+            <option value="Kinetic Yoga">Kinetic Yoga</option>
+            <option value="Elite CrossFit">Elite CrossFit</option>
+          </select>
+          <span id="error-field-class" class="form-error" role="alert"></span>
+        </div>
+
+        <!-- Preferred Time Slot -->
+        <div class="form-group">
+          <label class="form-label" for="field-slot">Preferred Time Slot</label>
+          <select
+            id="field-slot"
+            class="form-select"
+            required
+            aria-required="true"
+            aria-describedby="error-field-slot"
+          >
+            <option value="" disabled selected>Select a slot</option>
+            <optgroup label="Morning">
+              <option value="06:00 AM – 07:00 AM">06:00 AM – 07:00 AM</option>
+              <option value="07:15 AM – 08:15 AM">07:15 AM – 08:15 AM</option>
+              <option value="08:30 AM – 09:30 AM">08:30 AM – 09:30 AM</option>
+            </optgroup>
+            <optgroup label="Afternoon">
+              <option value="12:00 PM – 01:00 PM">12:00 PM – 01:00 PM</option>
+              <option value="01:30 PM – 02:30 PM">01:30 PM – 02:30 PM</option>
+            </optgroup>
+            <optgroup label="Evening">
+              <option value="05:00 PM – 06:00 PM">05:00 PM – 06:00 PM</option>
+              <option value="06:30 PM – 07:30 PM">06:30 PM – 07:30 PM</option>
+              <option value="08:00 PM – 09:00 PM">08:00 PM – 09:00 PM</option>
+            </optgroup>
+          </select>
+          <span id="error-field-slot" class="form-error" role="alert"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary modal-submit" aria-live="polite">
+          <span class="btn-text">Confirm Reservation</span>
+        </button>
+
+      </form>
+
+      <!-- Success State — shown after successful API call -->
+      <div id="booking-success" class="booking-success" role="status" aria-live="polite">
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h3>You're confirmed!</h3>
+        <p>
+          Your slot has been reserved. We'll send confirmation details
+          to your phone shortly.
+        </p>
+        <button
+          class="btn btn-ghost"
+          style="margin-top: 1.5rem;"
+          onclick="document.getElementById('booking-modal').classList.remove('open'); document.body.style.overflow=''; window.resetForm();"
+        >
+          Close
+        </button>
+      </div>
+
+    </div><!-- /.modal -->
+  </div><!-- /.modal-backdrop -->
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">APEX<span>.</span></div>
+          <p class="footer-desc">Ultra-premium fitness. Precision programming. A community that refuses average.</p>
+        </div>
+        <div>
+          <div class="footer-col-title">Explore</div>
+          <ul class="footer-links">
+            <li><a href="classes.html"  class="footer-link">Classes</a></li>
+            <li><a href="trainers.html" class="footer-link">Trainers</a></li>
+            <li><a href="pricing.html"  class="footer-link">Memberships</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Company</div>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">About Apex</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-col-title">Contact</div>
+          <ul class="footer-links">
+            <li><a href="tel:+911234567890" class="footer-link">+91 12345 67890</a></li>
+            <li><a href="mailto:hello@apexgym.in" class="footer-link">hello@apexgym.in</a></li>
+            <li><span class="footer-link">MG Road, Bangalore 560001</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2025 Apex Gym. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-btn" aria-label="Instagram">&#x1F4F7;</a>
+          <a href="#" class="social-btn" aria-label="YouTube">&#x25B6;</a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+
+  <!-- Modal select auto-fill from data-class attribute -->
+  <script>
+    // Enhance reserve buttons: when clicked, set the select dropdown value
+    // to match the data-class attribute on the button.
+    document.addEventListener('DOMContentLoaded', function() {
+      document.querySelectorAll('.reserve-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          const className = btn.dataset.class;
+          const select = document.getElementById('field-class');
+          if (select && className) {
+            select.value = className;
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
